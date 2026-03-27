@@ -1,0 +1,35 @@
+node_modules/
+dist/
+coverage/
+
+# Local knowledge artifacts
+.knowledge/
+*.sqlite
+*.sqlite-journal
+*.db
+*.db-*
+*.sqlite-shm
+*.sqlite-wal
+
+# OS / Python
+.DS_Store
+__pycache__/
+
+# Local environment secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Local AI tooling configs / plans
+.claude/settings.local.json
+.cursor/plans/
+
+# Generated logs / temp files
+*.log
+*.tmp
+*.temp
+
+# Local-only project content
+scripts/
+fixtures/

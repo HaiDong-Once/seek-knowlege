@@ -1,0 +1,30 @@
+{
+  "name": "@knowledge/mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "knowledge-mcp": "./dist/server.js"
+  },
+  "files": [
+    "dist/server.js"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "sqlite-vec": "^0.1.7",
+    "@xenova/transformers": "^2.17.0",
+    "pdf-parse": "^2.4.5"
+  },
+  "devDependencies": {
+    "@knowledge/core": "workspace:*",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0",
+    "typescript": "^5.5.0",
+    "tsup": "^8.0.0",
+    "vitest": "^2.1.9"
+  }
+}

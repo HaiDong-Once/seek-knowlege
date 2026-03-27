@@ -1,0 +1,16 @@
+{
+  "name": "knowledge-retrieval",
+  "private": true,
+  "scripts": {
+    "build": "pnpm -r run build",
+    "kb": "node ./packages/cli/dist/index.js",
+    "mcp": "node ./packages/mcp/dist/server.js",
+    "eval:regression": "node ./packages/cli/dist/index.js build --source fixtures/files --exclude '**/测试集使用说明.md' && python3 scripts/eval_regression.py --mode command --command \"node ./packages/cli/dist/index.js search --json --top-k 12\" --output-json fixtures/regression/last-report.json",
+    "test": "pnpm -r run test",
+    "test:coverage": "pnpm --filter @knowledge/core test:coverage",
+    "clean": "pnpm -r run clean"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
